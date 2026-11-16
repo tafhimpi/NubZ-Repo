@@ -1,190 +1,117 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>TAFHIM.PX — Digital creator, web builder &amp; music lover</title>
-<meta name="description" content="TAFHIM.PX is the pixel-crafted digital home of Tafhim (tafhimx): code, music, design and ways to get in touch.">
-<meta name="theme-color" content="#070908">
+<title>Tafhim — web builder &amp; music lover</title>
+<meta name="description" content="Tafhim builds websites, small tools and experiments, with a playlist always running. Code, music, design and ways to get in touch.">
+<meta property="og:title" content="Tafhim — web builder &amp; music lover">
+<meta property="og:description" content="Websites, small tools and experiments, built with a playlist on repeat.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tafhim.bond/">
+<meta name="theme-color" content="#0b0b0b">
 <link rel="canonical" href="https://tafhim.bond/">
-<meta property="og:type" content="website"><meta property="og:title" content="TAFHIM.PX — Digital creator"><meta property="og:description" content="A pixel-crafted digital space for ideas, code, music and design."><meta property="og:url" content="https://tafhim.bond/">
-<meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Tafhim","alternateName":"tafhimx","url":"https://tafhim.bond","email":"nub@tafhim.bond","sameAs":["https://github.com/tafhimpi","https://instagram.com/tafhimv","https://t.me/tafhimx"]}</script>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23c7ff55'/><path d='M16 13h32v9H36v29h-8V22H16z' fill='%23070908'/></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#070908;--panel:#0d120e;--panel2:#0a0e0b;--line:rgba(211,235,216,.14);--ink:#eef5ee;--muted:#8b968d;--a:#c7ff55;--a2:#48a85c;--warn:#ffd166;--px:'Silkscreen',ui-monospace,monospace;--mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;--e:cubic-bezier(.2,.8,.2,1)}
-*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:5rem}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.7 var(--mono);overflow-x:hidden}
-a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid var(--warn);outline-offset:3px}
-.wrap{position:relative;z-index:2;width:min(100% - 2.5rem,70rem);margin-inline:auto}
-.grid-bg{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;background-image:linear-gradient(rgba(199,255,85,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(199,255,85,.05) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(#000,transparent 80%)}
-.orb{position:fixed;border-radius:50%;filter:blur(100px);opacity:.13;pointer-events:none;z-index:0}.o1{width:420px;height:420px;background:var(--a);top:60px;right:-160px;animation:dr 10s ease-in-out infinite}.o2{width:300px;height:300px;background:var(--a2);bottom:-80px;left:-120px;animation:dr 13s ease-in-out infinite reverse}
-@keyframes dr{50%{transform:translate(-40px,50px)}}
-#prog{position:fixed;top:0;left:0;right:0;height:4px;z-index:40;background:var(--a);transform-origin:0 50%;transform:scaleX(0)}
-#pre{position:fixed;inset:0;z-index:60;background:var(--bg);display:grid;place-items:center;font:700 .9rem var(--px);color:var(--a);letter-spacing:.12em;transition:opacity .6s,visibility .6s}#pre.out{opacity:0;visibility:hidden}
-#pre i{display:block;height:6px;margin-top:.8rem;background:var(--a);animation:ld .9s steps(10) forwards}@keyframes ld{from{width:0}to{width:100%}}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(7,9,8,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:4rem;gap:1rem}
-.brand{display:flex;align-items:center;gap:.7rem;font:700 .95rem var(--px);letter-spacing:.08em}.brand b{display:grid;place-items:center;width:1.9rem;height:1.9rem;background:var(--a);color:#071006}.brand em{font-style:normal;color:#667068}
-nav{display:flex;gap:.2rem;font:400 .72rem var(--px);letter-spacing:.12em}nav a{padding:.7rem .75rem;color:#98a198;transition:color .2s}nav a:hover,nav a.on{color:var(--a)}
-.pill{font:400 .68rem var(--px);letter-spacing:.1em;border:2px solid var(--line);padding:.4rem .7rem;display:inline-flex;gap:.5rem;align-items:center}.pill b,.dot{width:.5rem;height:.5rem;background:var(--a);box-shadow:0 0 10px var(--a);animation:pl 1.6s infinite}@keyframes pl{50%{opacity:.3}}
-.hero{padding:clamp(2.5rem,7vw,5.5rem) 0}.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
-.eb{font:400 .72rem var(--px);letter-spacing:.14em;color:var(--a);margin:0 0 1.2rem}
-h1{margin:0 0 1rem;font:700 clamp(2.3rem,7.4vw,4.8rem)/1 var(--px)}h1 span{display:block}h1 .ac{color:var(--a)}
-.cur{display:inline-block;width:.5em;height:1em;background:var(--a);vertical-align:-.1em;animation:bl 1s steps(2) infinite}@keyframes bl{50%{opacity:0}}
-.type{font-size:1.05rem;color:var(--warn);min-height:1.8em;margin:0 0 1rem}.lead{max-width:34rem;color:var(--muted);margin:0 0 2rem}
-.btns{display:flex;gap:1rem;flex-wrap:wrap}
-.btn{font:700 .8rem var(--px);letter-spacing:.08em;padding:1rem 1.4rem;border:3px solid var(--a);box-shadow:5px 5px 0 #000;display:inline-flex;align-items:center;min-height:3rem;cursor:pointer;transition:transform .2s var(--e),box-shadow .2s var(--e)}
-.btn.p{background:var(--a);color:#071006}.btn.g{background:var(--panel);color:var(--ink);border-color:var(--line)}
-@media(hover:hover){.btn:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 #000}}.btn:active{transform:translate(4px,4px);box-shadow:none}
-.frame{position:relative;background:var(--panel);border:3px solid var(--line);box-shadow:8px 8px 0 #000,0 0 70px -25px rgba(199,255,85,.5)}
-.ft,.fb{display:flex;justify-content:space-between;padding:.6rem .9rem;font:400 .68rem var(--px);letter-spacing:.1em;color:var(--muted)}.ft{border-bottom:3px solid var(--line)}.fb{border-top:3px solid var(--line)}.ft span:last-child{color:var(--a)}
-.face{position:relative;aspect-ratio:1;margin:1.4rem;background:var(--a);display:grid;place-items:center;overflow:hidden}
-.face::after{content:"";position:absolute;left:0;right:0;height:30%;background:linear-gradient(transparent,rgba(255,255,255,.35),transparent);animation:sc 3.4s linear infinite}@keyframes sc{from{top:-35%}to{top:110%}}
-.eyes{display:flex;gap:18%;width:56%;margin-top:-8%}.eyes i{flex:1;aspect-ratio:1;background:#071006;animation:bk 4s infinite}@keyframes bk{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
-.mouth{position:absolute;bottom:22%;width:30%;height:9%;background:#071006}
-.tag{position:absolute;font:700 .65rem var(--px);letter-spacing:.1em;background:var(--bg);border:2px solid var(--a);color:var(--a);padding:.35rem .6rem}.t1{top:-1rem;right:-.8rem;animation:fl 4s ease-in-out infinite}.t2{bottom:2.4rem;left:-1rem;animation:fl 5s ease-in-out infinite reverse}@keyframes fl{50%{transform:translateY(-8px)}}
-.tick{position:relative;z-index:2;overflow:hidden;border-block:1px solid var(--line);background:var(--panel2);font:400 .78rem var(--px);letter-spacing:.16em;color:var(--muted)}.tick div{display:flex;width:max-content;padding:.9rem 0;animation:mq 32s linear infinite}.tick span,.tick b{margin-right:2rem;white-space:nowrap}.tick b{color:var(--a)}@keyframes mq{to{transform:translateX(-50%)}}
-section.s{position:relative;z-index:2;padding:clamp(2.5rem,6vw,4.5rem) 0}
-.no{font:400 .72rem var(--px);letter-spacing:.16em;color:var(--a);margin:0 0 .6rem}
-h2{margin:0 0 1.8rem;font:700 clamp(1.5rem,4.4vw,2.4rem)/1.15 var(--px)}h2 span{color:var(--a)}
-.ab{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}.ab p{margin:0 0 1rem;color:#cfd8cf}.ab .m{color:var(--muted)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2.2rem}
-.card{background:var(--panel);border:3px solid var(--line);padding:1.2rem;box-shadow:6px 6px 0 #000;transition:transform .25s var(--e),border-color .25s}.card:hover{transform:translateY(-4px);border-color:var(--a)}.card h3{margin:.2rem 0 .4rem;font:700 1rem var(--px);color:var(--a)}.card p{margin:0;font-size:.85rem;color:var(--muted)}.card small{font:400 .68rem var(--px);color:#667068}
-.ed{display:grid;grid-template-columns:1.5fr 1fr;gap:1.4rem;align-items:stretch}
-.win{background:var(--panel);border:3px solid var(--line);box-shadow:8px 8px 0 #000;min-width:0}
-.bar{display:flex;align-items:center;gap:.4rem;background:var(--panel2);border-bottom:3px solid var(--line);padding:.55rem .9rem;font-size:.72rem;color:var(--muted)}.bar i{width:.65rem;height:.65rem;background:#fb7185}.bar i:nth-child(2){background:var(--warn)}.bar i:nth-child(3){background:var(--a)}.bar span{margin-left:.6rem}.bar em{margin-left:auto;font-style:normal;color:var(--a)}
-.code{margin:0;padding:1rem 0;font:400 .82rem/1.75 var(--mono);min-height:19.5rem;overflow:hidden;display:flex}
-.ln{padding:0 .9rem 0 1rem;text-align:right;color:#4b564e;user-select:none;white-space:pre}.src{white-space:pre;overflow:hidden;color:#dfe8df}
-.k{color:#ff7ab8}.s2{color:var(--warn)}.n{color:#7dd3fc}.c{color:#5d6b60;font-style:italic}.f{color:var(--a)}
-.out{padding:1rem 1.1rem;font-size:.8rem;display:grid;gap:.35rem;align-content:start;min-height:19.5rem}.out p{margin:0;opacity:0;transform:translateX(-8px);transition:.4s var(--e)}.out p.on{opacity:1;transform:none}.ok{color:var(--a)}.mu{color:var(--muted)}
-.pb{display:flex;gap:2px;margin-top:.6rem}.pb i{flex:1;height:.6rem;background:#16201a}.pb i.on{background:var(--a)}
-.mus{display:grid;grid-template-columns:auto 1fr;gap:2.5rem;align-items:center;padding:1.8rem;overflow:hidden}
-.deck{position:relative;width:min(70vw,17rem);aspect-ratio:1;cursor:pointer}
-.disc{position:absolute;inset:0;border-radius:50%;background:repeating-radial-gradient(#0a0a0a 0 3px,#151a16 3px 4px);border:3px solid #1d241f;box-shadow:6px 6px 0 #000;animation:sp 3.2s linear infinite}.disc::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 20deg,transparent 0 10%,rgba(199,255,85,.14) 14%,transparent 20% 60%,rgba(199,255,85,.1) 66%,transparent 72%)}
-.disc::after{content:"T";position:absolute;inset:32%;border-radius:50%;background:var(--a);color:#071006;display:grid;place-items:center;font:700 1.6rem var(--px);box-shadow:0 0 0 6px #0a0a0a}
-.deck.off .disc{animation-play-state:paused}@keyframes sp{to{transform:rotate(360deg)}}
-.arm{position:absolute;top:-4%;right:-6%;width:8px;height:62%;background:#aab5ac;transform-origin:50% 6%;transform:rotate(18deg);transition:transform .8s var(--e);border-radius:4px;box-shadow:3px 3px 0 #000}.arm::after{content:"";position:absolute;bottom:-6px;left:-6px;width:20px;height:14px;background:var(--a)}.arm::before{content:"";position:absolute;top:-10px;left:-9px;width:26px;height:26px;border-radius:50%;background:#2a332c;border:3px solid #aab5ac}
-.deck.off .arm{transform:rotate(-8deg)}
-.note{position:absolute;font:700 1.2rem var(--px);color:var(--a);pointer-events:none;animation:up 3.2s ease-out forwards}@keyframes up{from{opacity:0;transform:translate(0,0)}15%{opacity:1}to{opacity:0;transform:translate(var(--x),-130px) rotate(var(--r))}}
-.st{font:700 .72rem var(--px);letter-spacing:.12em;color:var(--a);display:flex;align-items:center;gap:.6rem;margin-bottom:.6rem}.mus h3{margin:0 0 .5rem;font:700 clamp(1.3rem,3.6vw,1.9rem)/1.2 var(--px)}.mus p{margin:0 0 1.2rem;color:var(--muted);max-width:30rem}
-#wv{display:block;width:100%;height:84px;margin:0 0 1.3rem;border-block:3px solid var(--line);background:var(--panel2)}
-.soc{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
-.lk{display:flex;align-items:center;gap:1rem;background:var(--panel);border:3px solid var(--line);box-shadow:6px 6px 0 #000;padding:1rem 1.1rem;min-height:5rem;color:inherit;font:inherit;text-align:left;cursor:pointer;width:100%;min-width:0;transition:transform .25s var(--e),border-color .25s,box-shadow .25s}
-@media(hover:hover){.lk:hover{transform:translate(4px,4px);box-shadow:2px 2px 0 #000;border-color:var(--a)}}
-.ic{flex:none;width:3rem;height:3rem;display:grid;place-items:center;background:rgba(199,255,85,.08);border:3px solid var(--line);color:var(--a);font:700 .8rem var(--px)}
-.lk small{display:block;font:400 .66rem var(--px);letter-spacing:.08em;color:var(--muted)}.lk strong{display:block;font-weight:500;word-break:break-word;line-height:1.25}.lk>span:nth-child(2){flex:1;min-width:0}.lk>b{color:var(--muted)}
-.cta{padding:1.6rem;display:grid;gap:.9rem}.cta p{margin:0;color:var(--muted)}.cta .cmd{font-size:.8rem}.cmd u{text-decoration:none;color:var(--a)}.cta h3{margin:0;font:700 clamp(1.3rem,4vw,2.1rem)/1.2 var(--px)}.cta h3 span{color:var(--a)}
-.mail{display:flex;gap:1rem 1.4rem;flex-wrap:wrap;align-items:center}.mail a{font:700 clamp(.95rem,3.6vw,1.25rem) var(--mono);color:var(--warn);border-bottom:3px solid var(--line);word-break:break-all}
-footer{position:relative;z-index:2;border-top:1px solid var(--line);padding:1.5rem 0 calc(1.5rem + env(safe-area-inset-bottom,0px));font:400 .72rem/2 var(--px);letter-spacing:.08em;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.2rem 1.5rem}footer a:hover{color:var(--a)}
-#toast{position:fixed;left:50%;bottom:calc(1.5rem + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--a);color:#071006;border:3px solid #000;font:700 .78rem var(--px);padding:.8rem 1.1rem;z-index:70;opacity:0;pointer-events:none;transition:.3s var(--e)}#toast.show{opacity:1;transform:translate(-50%,0)}
-.rv{opacity:0;transform:translateY(26px);transition:opacity .8s var(--e),transform .8s var(--e)}.rv.in{opacity:1;transform:none}
-@media(max-width:860px){.hero .wrap,.ab,.ed,.mus{grid-template-columns:1fr}.cards,.soc{grid-template-columns:1fr 1fr}.pill{display:none}.mus{justify-items:center}.mus>div:last-child{width:100%}}
-@media(max-width:560px){.wrap{width:min(100% - 1.75rem,70rem)}.cards,.soc{grid-template-columns:1fr}nav{font-size:.65rem}nav a{padding:.8rem .5rem}.code{font-size:.74rem}.t1{right:0}.t2{left:0}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.out p{opacity:1;transform:none}}
-</style>
-<noscript><style>#pre{display:none}.rv,.out p{opacity:1;transform:none}</style></noscript>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' fill='%230b0b0b'/%3E%3Cpath d='M1 1h26v26H1z' fill='none' stroke='%23e4e4e4' stroke-width='1.5'/%3E%3Cpath d='M7 8h14v4h-5v10h-4V12H7z' fill='%23e4e4e4'/%3E%3Crect x='17' y='19' width='5' height='3' fill='%239fd3a8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Bricolage+Grotesque:wght@600..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className="js"</script>
 </head>
 <body>
-<div id="pre"><div>BOOTING TAFHIM.PX<i></i></div></div>
-<div id="prog"></div><div class="grid-bg"></div><div class="orb o1"></div><div class="orb o2"></div>
-<header><div class="wrap"><a class="brand" href="#top"><b>T</b><span>TAFHIM<em>.PX</em></span></a>
-<nav aria-label="Main"><a href="#about">ABOUT</a><a href="#code">CODE</a><a href="#music">MUSIC</a><a href="#connect">CONNECT</a></nav>
-<span class="pill"><b></b>AVAILABLE</span></div></header>
-<main id="top">
-<section class="hero"><div class="wrap">
- <div><p class="eb">✦ DIGITAL CREATOR / BUILDER</p>
- <h1><span>I BUILD</span><span class="ac">DIGITAL WORLDS<i class="cur"></i></span></h1>
- <p class="type" id="type"></p>
- <p class="lead">Welcome to my little corner of the internet: a pixel-crafted space for ideas, experiments, code, music and everything in between.</p>
- <div class="btns"><a class="btn p" href="#code">EXPLORE ↓</a><a class="btn g" href="#connect">SAY HELLO ↗</a></div></div>
- <div style="position:relative"><div class="frame"><div class="ft"><span>TAFHIM.EXE</span><span>● ONLINE</span></div>
- <div class="face"><div class="eyes"><i></i><i></i></div><div class="mouth"></div></div><div class="fb"><span>SYS // 001</span><span>∞</span></div></div>
- <span class="tag t1">CREATIVE</span><span class="tag t2">010101</span></div>
-</div></section>
-<div class="tick" aria-hidden="true"><div id="tk"></div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="lg" viewBox="0 0 28 28"><path d="M1 1h26v26H1z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7 8h14v4h-5v10h-4V12H7z" fill="currentColor"/><rect class="cur" x="17" y="19" width="5" height="3" fill="#9fd3a8"/></symbol></svg>
 
-<section class="s" id="about"><div class="wrap rv">
- <p class="no">01 / ABOUT</p><h2>Curious by default.<br><span>Creative by choice.</span></h2>
- <div class="ab"><div><p>I’m Tafhim, also known as <b>tafhimx</b> online. I like turning ideas into things you can actually experience: tech, digital culture, music and the tiny interactions that make a website feel alive.</p>
- <p class="m">This site is built as a digital identity rather than a résumé: minimal, expressive and a little experimental.</p></div>
- <div class="cards" style="grid-template-columns:1fr;margin:0;gap:1rem"><div class="card"><small>01</small><h3>CODE</h3><p>Websites, small tools and experiments.</p></div><div class="card"><small>02</small><h3>MUSIC</h3><p>Always listening to something.</p></div><div class="card"><small>03</small><h3>DESIGN</h3><p>Pixels, details and motion.</p></div></div></div>
-</div></section>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top"><svg class="logo"><use href="#lg"/></svg>tafhim</a>
+  <nav class="nav"><a class="btn-l" href="#desk">desk</a><a class="btn-l" href="#music">music</a><a class="btn-l" href="#connect">connect</a></nav>
+  <a class="btn primary" href="#connect">say hello</a>
+</div></header>
 
-<section class="s" id="code"><div class="wrap rv">
- <p class="no">02 / CODE</p><h2>Ideas in, <span>pixels out.</span></h2>
- <div class="ed"><div class="win"><div class="bar"><i></i><i></i><i></i><span>tafhim.js</span><em>● live</em></div><pre class="code" aria-label="Animated code sample"><span class="ln" id="ln"></span><span class="src" id="src"></span></pre></div>
- <div class="win"><div class="bar"><i></i><i></i><i></i><span>terminal</span></div><div class="out" id="out">
- <p class="on"><span class="ok">tafhim@web</span>:~$ node tafhim.js</p><p>compiling ideas…</p><p class="ok">✓ build completed in 0.42s</p><p class="ok">✓ 3 ideas turned into pixels</p><p class="mu">status: shipped ✦</p><div class="pb" id="pb"></div></div></div></div>
-</div></section>
+<main class="wrap" id="top">
+<section class="hero">
+  <div>
+    <div class="phead"><span>web builder · music lover</span></div>
+    <h1 id="h1" aria-label="Code on repeat."><span class="ln" aria-hidden="true"><span class="tx" id="h1a">Code on</span></span><span class="ln o" aria-hidden="true"><span class="tx" id="h1b">repeat.</span></span></h1>
+    <p class="lede">I’m Tafhim. I build websites, small tools and experiments while a playlist runs in the background. Watch it happen on the right.</p>
+    <div class="get">
+      <div class="cta"><a class="btn primary" href="#connect">say hello</a><a class="btn" href="#desk">my desk</a></div>
+      <div class="avail"><span class="lab">find me on</span>
+        <a href="https://github.com/tafhimpi" target="_blank" rel="noopener">github</a>
+        <a href="https://instagram.com/tafhimv" target="_blank" rel="noopener">instagram</a>
+        <a href="https://t.me/tafhimx" target="_blank" rel="noopener">telegram</a>
+        <a href="https://open.spotify.com/playlist/11pxL7BnCd9unPOdqxJKhG?si=u4jroxcWSia2abGuJAL6Tw&amp;utm_source=copy-link&amp;pi=gKRBLs4ITGWY4" target="_blank" rel="noopener">spotify</a>
+      </div>
+      <div class="tick"><span class="chip">code</span><span class="chip">music</span><span class="chip">design</span></div>
+    </div>
+  </div>
 
-<section class="s" id="music"><div class="wrap rv">
- <p class="no">03 / MUSIC</p><h2>Always <span>listening.</span></h2>
- <div class="win"><div class="mus"><div class="deck" id="deck" role="button" tabindex="0" aria-label="Toggle record"><div class="disc"></div><div class="arm"></div></div>
- <div><div class="st"><span class="dot"></span><span id="stt">LISTENING</span></div><h3>Music is on.</h3><p>Headphones in, world out. Tap the record to pause the vibe, or jump into the playlist I keep on repeat.</p>
- <canvas id="wv" aria-hidden="true"></canvas>
- <a class="btn p" target="_blank" rel="noopener" href="https://open.spotify.com/playlist/11pxL7BnCd9unPOdqxJKhG?si=u4jroxcWSia2abGuJAL6Tw&utm_source=copy-link&pi=gKRBLs4ITGWY4">OPEN MY PLAYLIST ↗</a></div></div></div>
-</div></section>
+  <div class="sheet" id="sheet">
+    <div class="phead"><span>live status</span><span class="try"><b>click anything</b> · it works</span></div>
+    <svg class="hcur" id="hcur" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 2 L3 18 L7.5 13.8 L10.5 20 L13.2 18.8 L10.3 12.8 L16.5 12.6 Z" fill="#eceded" stroke="#08090a" stroke-width="1.4" stroke-linejoin="round"/></svg>
+    <div class="row"><div>
+      <div class="tbar"><span class="dots"><i></i><i></i><i></i></span><span class="url">tafhim.bond</span><span class="x">⋯</span><span class="x me" id="me"><svg class="logo sm"><use href="#lg"/></svg></span></div>
+      <div class="pp" id="pp">
+        <div class="bar"><span class="chip">tafhim</span><span class="chip on">online</span><span class="chip grow on" id="stchip">coding</span><span class="chip" id="clock">--:--</span></div>
+        <section class="panel"><div class="panel-head"><span>now playing</span><span>1</span></div>
+          <div class="source on" id="source" role="button" tabindex="0" aria-pressed="true">
+            <div class="line"><span class="title">Spotify</span><label class="switch" title="Play or pause"><input type="checkbox" id="sw" checked aria-label="Play music"></label></div>
+            <div><span class="tag" id="tag">♪ playing</span><span class="meta">my playlist · on repeat</span></div>
+            <div class="hr"></div><span class="meta state" id="state">● playing now</span>
+          </div></section>
+        <section class="panel"><div class="panel-head"><span>coding</span><span class="verdict ok">● running</span></div>
+          <div class="kv"><div><span>build</span><b>0.42 s</b></div><div><span>shipped</span><b>3 ideas</b></div><div><span>now</span><b class="ok" id="now">coding</b></div></div>
+          <div class="bars" id="bars"></div><div class="meta">tafhim.js · last 2 s</div></section>
+        <section class="panel"><div class="panel-head"><span>focus</span><span>pick one</span></div>
+          <div class="grid" role="radiogroup" id="tiles">
+            <button class="tile" role="radio" aria-checked="true"><b>code</b><small>sites &amp; tools</small></button>
+            <button class="tile" role="radio" aria-checked="false"><b>music</b><small>always on</small></button>
+            <button class="tile" role="radio" aria-checked="false"><b>design</b><small>pixels &amp; motion</small></button>
+          </div></section>
+      </div>
+    </div></div>
+  </div>
+</section>
 
-<section class="s" id="connect"><div class="wrap">
- <div class="rv"><p class="no">04 / CONNECT</p><h2>Find me <span>elsewhere.</span></h2></div>
- <div class="soc rv">
- <a class="lk" href="https://github.com/tafhimpi" target="_blank" rel="noopener"><span class="ic">GH</span><span><small>GITHUB</small><strong>@tafhimpi</strong></span><b>↗</b></a>
- <a class="lk" href="https://instagram.com/tafhimv" target="_blank" rel="noopener"><span class="ic">IG</span><span><small>INSTAGRAM</small><strong>@tafhimv</strong></span><b>↗</b></a>
- <a class="lk" href="https://t.me/tafhimx" target="_blank" rel="noopener"><span class="ic">TG</span><span><small>TELEGRAM</small><strong>@tafhimx</strong></span><b>↗</b></a>
- <button class="lk" type="button" data-copy="tafhimx"><span class="ic">DC</span><span><small>DISCORD · TAP TO COPY</small><strong>tafhimx</strong></span><b>⧉</b></button>
- <a class="lk" href="https://open.spotify.com/playlist/11pxL7BnCd9unPOdqxJKhG?si=u4jroxcWSia2abGuJAL6Tw&utm_source=copy-link&pi=gKRBLs4ITGWY4" target="_blank" rel="noopener"><span class="ic">SP</span><span><small>SPOTIFY</small><strong>My playlist</strong></span><b>↗</b></a>
- <a class="lk" href="mailto:nub@tafhim.bond"><span class="ic">@</span><span><small>EMAIL</small><strong>nub@tafhim.bond</strong></span><b>↗</b></a></div>
- <div class="win rv" style="margin-top:2rem"><div class="bar"><i></i><i></i><i></i><span>contact.sh</span><em>● live</em></div><div class="cta">
- <p class="cmd"><u>tafhim@web</u>:~$ ./start-contact</p><h3>Let’s make something<br><span>worth opening.</span></h3><p>For ideas, projects, collaborations or just a good conversation.</p>
- <div class="mail"><a href="mailto:nub@tafhim.bond">nub@tafhim.bond</a><button class="btn g" type="button" data-copy="nub@tafhim.bond">COPY EMAIL</button></div></div></div>
-</div></section>
+<section class="sec" id="desk">
+  <div class="rail"><div class="phead"><span>desk</span></div><h2>On my desk.</h2>
+    <p class="intro">Small things that keep me company while I build. The cat likes being clicked, and the record spins whenever the music plays.</p></div>
+  <div class="body"><div class="desk">
+    <div class="obj"><div class="phead"><span>cat</span><span class="ok" id="catst">● chilling</span></div><div class="stage" id="catstage" role="button" tabindex="0" aria-label="Pet the cat"><svg id="cat" viewBox="0 0 80 68" shape-rendering="crispEdges" aria-hidden="true"></svg><i class="heart" id="heart">♥</i></div></div>
+    <div class="obj"><div class="phead"><span>record</span><span class="ok" id="recst">● spinning</span></div><div class="stage"><svg id="rec" class="on" viewBox="0 0 80 80" aria-hidden="true"><g class="disc"><circle cx="38" cy="42" r="30" fill="#0d0d0d" stroke="#3a3a3a"/><circle cx="38" cy="42" r="24" fill="none" stroke="#1f1f1f"/><circle cx="38" cy="42" r="18" fill="none" stroke="#1f1f1f"/><circle cx="38" cy="42" r="10" fill="#9fd3a8"/><circle cx="38" cy="42" r="2" fill="#0b0b0b"/><path d="M38 14a28 28 0 0 1 22 12" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="2"/></g><g class="arm"><line x1="72" y1="10" x2="52" y2="36" stroke="#8d8d8d" stroke-width="2"/><circle cx="72" cy="10" r="4" fill="#3a3a3a"/><rect x="48" y="34" width="6" height="4" fill="#e4e4e4"/></g></svg></div></div>
+    <div class="obj"><div class="phead"><span>coffee</span><span class="ok">● hot</span></div><div class="stage"><svg id="cup" viewBox="0 0 80 68" shape-rendering="crispEdges" aria-hidden="true"></svg></div></div>
+    <div class="obj"><div class="phead"><span>plant</span><span class="ok">● growing</span></div><div class="stage"><svg viewBox="0 0 80 68" shape-rendering="crispEdges" aria-hidden="true"><g class="pl"><rect x="38" y="22" width="4" height="22" fill="#6aa37a"/><rect x="30" y="32" width="8" height="4" fill="#9fd3a8"/><rect x="26" y="28" width="4" height="4" fill="#9fd3a8"/><rect x="42" y="26" width="8" height="4" fill="#9fd3a8"/><rect x="50" y="22" width="4" height="4" fill="#9fd3a8"/><rect x="36" y="18" width="8" height="4" fill="#9fd3a8"/><rect x="38" y="14" width="4" height="4" fill="#9fd3a8"/></g><rect x="24" y="44" width="32" height="4" fill="#946c56"/><rect x="28" y="48" width="24" height="12" fill="#7a5a48"/><rect x="32" y="60" width="16" height="4" fill="#7a5a48"/></svg></div></div>
+  </div></div>
+</section>
+
+<section class="sec" id="music">
+  <div class="rail"><div class="phead"><span>music</span></div><h2>Always listening.</h2>
+    <p class="intro">Headphones in, world out. This is the playlist I keep on repeat while I build.</p></div>
+  <div class="body">
+    <div class="table-wrap"><table><thead><tr><th>Source</th><th>What it is</th><th>Mood</th><th></th></tr></thead><tbody>
+      <tr><td>Spotify</td><td>My playlist</td><td>on repeat</td><td><a href="https://open.spotify.com/playlist/11pxL7BnCd9unPOdqxJKhG?si=u4jroxcWSia2abGuJAL6Tw&amp;utm_source=copy-link&amp;pi=gKRBLs4ITGWY4" target="_blank" rel="noopener">open ↗</a></td></tr>
+    </tbody></table></div>
+    <div class="panel"><div class="foot"><a class="btn primary" href="https://open.spotify.com/playlist/11pxL7BnCd9unPOdqxJKhG?si=u4jroxcWSia2abGuJAL6Tw&amp;utm_source=copy-link&amp;pi=gKRBLs4ITGWY4" target="_blank" rel="noopener">open my playlist</a><span>or tap the Spotify card at the top to pause the vibe.</span></div></div>
+  </div>
+</section>
+
+<section class="sec" id="connect">
+  <div class="rail"><div class="phead"><span>connect</span></div><h2>Find me elsewhere.</h2>
+    <p class="intro">For ideas, projects, collaborations or just a good conversation.</p></div>
+  <div class="body">
+    <div class="table-wrap"><table><thead><tr><th>Where</th><th>Handle</th><th></th></tr></thead><tbody>
+      <tr><td>GitHub</td><td>@tafhimpi</td><td><a href="https://github.com/tafhimpi" target="_blank" rel="noopener">open ↗</a></td></tr>
+      <tr><td>Instagram</td><td>@tafhimv</td><td><a href="https://instagram.com/tafhimv" target="_blank" rel="noopener">open ↗</a></td></tr>
+      <tr><td>Telegram</td><td>@tafhimx</td><td><a href="https://t.me/tafhimx" target="_blank" rel="noopener">open ↗</a></td></tr>
+      <tr><td>Discord</td><td>tafhimx</td><td><a href="#" data-copy="tafhimx">copy</a></td></tr>
+      <tr><td>Email</td><td>nub@tafhim.bond</td><td><a href="mailto:nub@tafhim.bond">write ↗</a></td></tr>
+    </tbody></table></div>
+    <div class="panel"><div class="foot"><a class="btn primary" href="mailto:nub@tafhim.bond">say hello</a><a class="btn" href="#" data-copy="nub@tafhim.bond">copy email</a></div></div>
+  </div>
+</section>
 </main>
-<footer><div class="wrap"><span>© <span id="y">2026</span> TAFHIM.PX</span><span>BUILT WITH ✦ &amp; PIXELS</span><a href="#top">BACK TO TOP ↑</a></div></footer>
-<div id="toast" role="status"></div>
-<script>
-(function(){
-var R=matchMedia('(prefers-reduced-motion: reduce)').matches;function $(i){return document.getElementById(i)}
-$('y').textContent=new Date().getFullYear();setTimeout(function(){$('pre').classList.add('out')},R?0:1100);
-var tk=['TAFHIM','PIXEL MIND','CODE / MUSIC / DESIGN','KEEP EXPLORING'].map(function(t){return'<span>'+t+'</span><b>✦</b>'}).join('');$('tk').innerHTML=tk+tk+tk+tk;
-/* hero typing */
-var ph=['Web builder.','Music lover.','Always online.','Open to chat.'],p=0,c=0,d=0,te=$('type');
-(function t(){var s=ph[p];te.innerHTML=s.slice(0,c)+'<i class="cur"></i>';if(R){te.textContent=ph[0];return}
-if(!d&&c<s.length){c++;setTimeout(t,85)}else if(!d){d=1;setTimeout(t,1500)}else if(c>0){c--;setTimeout(t,40)}else{d=0;p=(p+1)%ph.length;setTimeout(t,300)}})();
-/* reveal + progress + nav */
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);if(e.target.querySelector('#src'))codeGo()}})},{threshold:.12});
-document.querySelectorAll('.rv').forEach(function(e){R?e.classList.add('in'):io.observe(e)});
-var L=document.querySelectorAll('nav a'),S=['about','code','music','connect'].map($);
-function sc(){var h=document.documentElement.scrollHeight-innerHeight;$('prog').style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0)+')';var k=-1;S.forEach(function(s,i){if(s.getBoundingClientRect().top<innerHeight*.4)k=i});L.forEach(function(a,i){a.classList.toggle('on',i===k)})}
-addEventListener('scroll',sc,{passive:true});sc();
-/* code editor animation */
-var CODE=['// tafhim.js','const tafhim = {','  role: "digital creator",','  loves: ["code", "music", "design"],','  available: true,','};','','function build(ideas) {','  return ideas.map(i => pixel(i));','}','','build(tafhim.loves); // ship it'].join('\n');
-function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
-function hl(s){return esc(s).replace(/(\/\/.*$)|("[^"]*")|\b(const|function|return)\b|\b(true|false)\b|\b([a-zA-Z_]+)(?=\()/gm,function(m,a,b,k,t,f){return a?'<span class="c">'+a+'</span>':b?'<span class="s2">'+b+'</span>':k?'<span class="k">'+k+'</span>':t?'<span class="n">'+t+'</span>':'<span class="f">'+f+'</span>'})}
-var started=0,pb=$('pb'),P=[];for(var i=0;i<20;i++){var b=document.createElement('i');pb.appendChild(b);P.push(b)}
-function lines(n){var o=[];for(var i=1;i<=n;i++)o.push(i);$('ln').textContent=o.join('\n')}
-function codeGo(){if(started)return;started=1;var outs=document.querySelectorAll('#out p'),n=0;
-if(R){$('src').innerHTML=hl(CODE);lines(12);P.forEach(function(x){x.classList.add('on')});outs.forEach(function(o){o.classList.add('on')});return}
-(function run(){n=0;$('src').innerHTML='';outs.forEach(function(o,i){o.classList.toggle('on',i===0)});P.forEach(function(x){x.classList.remove('on')});
-(function ty(){n++;var t=CODE.slice(0,n);$('src').innerHTML=hl(t)+'<i class="cur"></i>';lines(t.split('\n').length);
-if(n<CODE.length)return setTimeout(ty,CODE[n-1]==='\n'?120:26);
-var k=1;(function nx(){if(k<outs.length){outs[k].classList.add('on');if(k===1)prog(0);k++;setTimeout(nx,650)}else setTimeout(run,5200)})()})()})()}
-function prog(i){if(i<P.length){P[i].classList.add('on');setTimeout(function(){prog(i+1)},70)}}
-/* vinyl + notes + wave */
-var deck=$('deck'),on=1;
-function tog(){on=!on;deck.classList.toggle('off',!on);$('stt').textContent=on?'LISTENING':'PAUSED'}
-deck.addEventListener('click',tog);deck.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tog()}});
-if(!R)setInterval(function(){if(!on||document.hidden)return;var n=document.createElement('span');n.className='note';n.textContent=['♪','♫','♩'][Math.random()*3|0];n.style.left=(20+Math.random()*60)+'%';n.style.top='10%';n.style.setProperty('--x',(Math.random()*80-40)+'px');n.style.setProperty('--r',(Math.random()*40-20)+'deg');deck.appendChild(n);setTimeout(function(){n.remove()},3300)},700);
-var wv=$('wv'),x=wv.getContext('2d'),W,H;function rs(){var r=Math.min(2,devicePixelRatio||1);W=wv.clientWidth;H=wv.clientHeight;wv.width=W*r;wv.height=H*r;x.setTransform(r,0,0,r,0,0)}rs();addEventListener('resize',rs);var amp=1;
-function dw(ts){var t=ts/1000;x.clearRect(0,0,W,H);amp+=((on?1:.04)-amp)*.06;
-for(var i=0;i<W;i+=6){var u=i/W,y=H/2+Math.sin(u*9+t*3)*H*.2*amp*(.6+.4*Math.sin(t*1.3+u*3))+Math.sin(u*23-t*5)*H*.1*amp;x.fillStyle=u<.5?'#c7ff55':'#48a85c';x.globalAlpha=.35+.65*Math.abs(Math.sin(u*6+t));x.fillRect(i,Math.round(y/6)*6,5,5)}x.globalAlpha=1}
-if(R)dw(900);else(function f(ts){dw(ts);requestAnimationFrame(f)})(performance.now());
-/* copy */
-var to=$('toast'),tm;function say(m){to.textContent=m;to.classList.add('show');clearTimeout(tm);tm=setTimeout(function(){to.classList.remove('show')},1900)}
-document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){var v=b.dataset.copy;try{navigator.clipboard.writeText(v).then(function(){say('COPIED: '+v)},function(){say(v)})}catch(e){say(v)}})});
-})();
-</script>
+
+<footer class="wrap"><span>tafhim · 2026</span><span><a href="#top">back to top ↑</a></span></footer>
+<div class="toast" id="toast">copied</div>
+<script src="script.js"></script>
 </body>
 </html>
